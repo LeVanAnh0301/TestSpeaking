@@ -14,13 +14,17 @@ This project is a full-stack application that allows users to **record their voi
 ---
 
 ## 📦 Project Structure
-voice-to-text/
-│── backend/                # FastAPI backend
-│   ├── app.py              # Main API
+```plaintext
+speech-to-text-app/
+├── backend/
+│   ├── app.py              # Flask backend with OpenAI API integration
 │   ├── requirements.txt    # Python dependencies
 │
-│── frontend/               # React frontend
-│   ├── src/                # React source code
-│   ├── package.json        # Node dependencies
+├── frontend/
+│   ├── public/             # Static files
+│   ├── src/
+│   │   ├── App.js          # Main React component
+│   │   ├── index.js        # React entry point
+│   ├── package.json        # Node.js dependencies
 │
-│── README.md
+└── README.md               # Project documentation
